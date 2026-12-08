@@ -1,3 +1,9 @@
+# 0.6.1
+
+- The QR code of an expired request is blurred when the server drew it as well (an `img` in `[data-ld-qr]`), not
+  only the script's `svg`; the notice above it stays sharp.
+- `ws` 8.23.1 in the lock file (GHSA-37g9-w4hg-h9qr). The built files do not contain it.
+
 # 0.6.0
 
 - **WalletConnect shows its connection code.** XRPL Connect's WalletConnect adapter opens WalletConnect's
